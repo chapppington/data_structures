@@ -49,6 +49,17 @@ class LinkedList:
 
         return node.element
     
+    def set(self, index, element):
+        i = 0
+        node = self.head
+
+        while i < index:
+            node = node.next_node
+            i += 1
+
+        node.element = element
+        return element
+
     def remove(self, index):
         i = 0
         node = self.head
@@ -80,6 +91,8 @@ ll.append(3)
 ll.insert(99999, 1)
 ll.insert(88888, 2)
 ll.remove(2)
+ll.set(2, 99999)
+ll.set(3, 88888)
 ll.out()
 
 print("===========")
